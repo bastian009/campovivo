@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campo Vivo | Estrategia de Diseño y Mercado</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;700;800;900&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0c1a0e; /* Fondo verde oscuro, casi negro */
+            color: #d1fae5; /* Texto principal verde muy claro */
+            line-height: 1.5;
+        }
+        .section-title {
+            font-size: clamp(3.5rem, 12vw, 9rem);
+            font-weight: 900;
+            line-height: 0.9;
+            letter-spacing: -0.05em;
+            color: #10b981; /* Verde esmeralda para el impacto */
+            margin-bottom: 0.5rem;
+        }
+        .subtitle {
+            font-size: clamp(2rem, 5vw, 4rem);
+            font-weight: 700;
+            line-height: 1.1;
+            color: #6ee7b7;
+        }
+        .card {
+            background-color: #18331d; /* Fondo de tarjeta más oscuro */
+            border-left: 6px solid #10b981;
+        }
+    </style>
+</head>
+<body class="min-h-screen">
+
+    <main class="max-w-7xl mx-auto px-4 py-16 space-y-20">
+
+        <!-- TÍTULO PRINCIPAL -->
+        <header class="text-center pt-8 pb-16">
+            <h1 class="text-7xl sm:text-9xl font-black text-white leading-none tracking-tighter">CAMPO VIVO</h1>
+            <p class="text-3xl sm:text-4xl text-emerald-400 mt-4 font-light">
+                Diseño Industrial para la Agroecología Urbana
+            </p>
+        </header>
+
+        <!-- SECCIÓN 1: ORGANIZACIÓN -->
+        <section id="organizacion" class="p-8 rounded-2xl">
+            <h2 class="section-title text-left">
+                ORGANIZACIÓN
+            </h2>
+            <h3 class="subtitle mt-4">
+                Asociación Campesina Agroecológica
+            </h3>
+            <p class="mt-6 text-xl md:text-2xl max-w-5xl">
+                Campo Vivo es una asociación de familias en **San Sebastián de Palmitas, Medellín**. Su misión es el desarrollo, la conservación y el bienestar comunitario a través de la **producción artesanal y 100% agroecológica** de bioinsumos, como los <span class="text-emerald-300 font-bold">Humatos de Potasio</span>.
+            </p>
+            <p class="mt-4 text-lg text-gray-400">
+                El proyecto busca formalizar el empaque y la identidad para superar la dependencia de envases improvisados y posicionar sus productos en el mercado urbano consciente de Medellín.
+            </p>
+        </section>
+
+        <!-- SECCIÓN 2: EQUIPO DE DISEÑO -->
+        <section id="equipo" class="p-8">
+            <h2 class="section-title text-right">
+                DISEÑO
+            </h2>
+            <div class="subtitle text-right text-emerald-300 mt-4">
+                SEBASTIÁN SÁNCHEZ
+            </div>
+            <p class="mt-4 text-2xl md:text-3xl text-right font-medium">
+                Estudiante de Diseño Industrial
+            </p>
+            <p class="mt-2 text-lg text-gray-400 text-right max-w-3xl ml-auto">
+                Encargado de la propuesta de <span class="font-bold text-white">empaque sostenible, identidad visual y estrategia comercial</span> para facilitar la articulación de los Humatos de Potasio con el mercado urbano.
+            </p>
+        </section>
+
+        <!-- SECCIÓN 3: PÚBLICO OBJETIVO -->
+        <section id="publico" class="p-8 space-y-10">
+            <h2 class="section-title text-left">
+                PÚBLICO
+            </h2>
+            <h3 class="subtitle">
+                Consumidor Consciente y Urbano
+            </h3>
+
+            <div class="grid md:grid-cols-3 gap-6">
+                
+                <!-- Buyer Persona 1: Laura Álvarez (Base) -->
+                <div class="card p-6 rounded-xl shadow-2xl">
+                    <h4 class="text-2xl font-bold text-emerald-300 mb-2">1. LAURA ÁLVAREZ</h4>
+                    <p class="text-lg font-light text-gray-300">Diseñadora Freelance, 27 años, Medellín.</p>
+                    <ul class="list-disc list-inside ml-2 mt-2 text-sm text-gray-400 space-y-1">
+                        <li>Estilo de vida: Urbana, con huerta casera.</li>
+                        <li>Búsqueda: Trazabilidad, reducción de impacto ambiental.</li>
+                        <li>Compra: Ferias agroecológicas, empaques reutilizables.</li>
+                    </ul>
+                </div>
+                
+                <!-- Buyer Persona 2: Familias con Huertas (Aspiracional) -->
+                <div class="card p-6 rounded-xl shadow-2xl">
+                    <h4 class="text-2xl font-bold text-emerald-300 mb-2">2. FAMILIAS URBANAS</h4>
+                    <p class="text-lg font-light text-gray-300">Padres/Madres, 35-45 años, Valle de Aburrá.</p>
+                    <ul class="list-disc list-inside ml-2 mt-2 text-sm text-gray-400 space-y-1">
+                        <li>Estilo de vida: Priorizan la salud y la educación sostenible.</li>
+                        <li>Búsqueda: Productos sin químicos para el consumo familiar.</li>
+                        <li>Compra: Tiendas orgánicas y aliados de barrio.</li>
+                    </ul>
+                </div>
+                
+                <!-- Buyer Persona 3: Agricultor Urbano (Técnico) -->
+                <div class="card p-6 rounded-xl shadow-2xl">
+                    <h4 class="text-2xl font-bold text-emerald-300 mb-2">3. HORTELANO ACTIVO</h4>
+                    <p class="text-lg font-light text-gray-300">Joven o adulto, 25-50 años, miembro de red de huertas.</p>
+                    <ul class="list-disc list-inside ml-2 mt-2 text-sm text-gray-400 space-y-1">
+                        <li>Estilo de vida: Búsqueda activa de insumos orgánicos y conocimiento.</li>
+                        <li>Búsqueda: Precio accesible y justificación técnica agroecológica.</li>
+                        <li>Compra: Venta directa y convenios con asociaciones.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Mapa de Empatía (Resumen) -->
+            <div class="pt-8">
+                <h4 class="subtitle !text-3xl text-emerald-400 mb-4">MAPA DE EMPATÍA</h4>
+                <div class="grid md:grid-cols-2 gap-4 text-lg">
+                    <div class="p-4 bg-emerald-900/50 rounded-lg">
+                        <p class="font-bold text-white">CONECTAN POR:</p>
+                        <p>Ética, estética, coherencia, trazabilidad real y autenticidad campesina.</p>
+                    </div>
+                    <div class="p-4 bg-emerald-900/50 rounded-lg">
+                        <p class="font-bold text-white">DESCONFIAN DE:</p>
+                        <p>Marcas "verdes" sin sustento, falta de protocolos, informalidad en la presentación.</p>
+                    </div>
+                </div>
+                <p class="mt-4 text-xl font-medium text-emerald-300">
+                    Este público legitima la marca por coherencia ética y estética, impulsando su difusión orgánica.
+                </p>
+            </div>
+
+        </section>
+
+        <!-- SECCIÓN 4: PLAZA Y CANALES -->
+        <section id="plaza" class="p-8">
+            <h2 class="section-title text-right">
+                PLAZA
+            </h2>
+            <h3 class="subtitle text-right mt-4 text-emerald-400">
+                Canales de Comercialización
+            </h3>
+            <p class="mt-6 text-2xl text-right max-w-5xl ml-auto">
+                La estrategia de distribución se enfoca en canales que valoran la sostenibilidad y el comercio justo.
+            </p>
+
+            <div class="mt-8 grid md:grid-cols-3 gap-6 text-center">
+                <div class="p-6 bg-emerald-900/50 rounded-xl">
+                    <p class="text-3xl font-bold text-white">COLIFLOR</p>
+                    <p class="text-sm mt-1 text-gray-400">Punto de acopio y distribución clave que recoge directamente en Palmitas.</p>
+                </div>
+                <div class="p-6 bg-emerald-900/50 rounded-xl">
+                    <p class="text-3xl font-bold text-white">ALIADOS ORGÁNICOS</p>
+                    <p class="text-sm mt-1 text-gray-400">Tiendas especializadas y mercados de productos naturales.</p>
+                </div>
+                <div class="p-6 bg-emerald-900/50 rounded-xl">
+                    <p class="text-3xl font-bold text-white">REDES COMUNITARIAS</p>
+                    <p class="text-sm mt-1 text-gray-400">Huertas urbanas, ferias ecológicas y venta directa en eventos.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN 5: LANZAMIENTO (4P & CAMPAÑA) -->
+        <section id="lanzamiento" class="p-8 space-y-10">
+            <h2 class="section-title text-left">
+                LANZAMIENTO
+            </h2>
+            <h3 class="subtitle">
+                Estrategia Comercial (4P)
+            </h3>
+
+            <div class="grid md:grid-cols-2 gap-8">
+                
+                <!-- Producto y Precio -->
+                <div class="space-y-6">
+                    <div class="card p-6 rounded-xl">
+                        <h4 class="text-3xl font-bold text-emerald-300">PRODUCTO</h4>
+                        <p class="text-lg mt-2">Humatos de Potasio (Bioinsumo Líquido). Empaque sostenible: **PET/HDPE reciclado** con etiqueta biodegradable. Se articula la identidad visual campesina para diferenciarlo.</p>
+                    </div>
+                    <div class="card p-6 rounded-xl">
+                        <h4 class="text-3xl font-bold text-emerald-300">PRECIO</h4>
+                        <p class="text-lg mt-2">Se fija un precio accesible al consumidor urbano, manteniendo un margen del 50% para la sostenibilidad de Campo Vivo. Precio sugerido: **$15.000 COP por litro**.</p>
+                    </div>
+                </div>
+
+                <!-- Plaza y Promoción -->
+                <div class="space-y-6">
+                    <div class="card p-6 rounded-xl">
+                        <h4 class="text-3xl font-bold text-emerald-300">PLAZA</h4>
+                        <p class="text-lg mt-2">Canales especializados como Coliflor, tiendas orgánicas, huertas urbanas y e-commerce básico. El objetivo es <span class="font-bold text-white">superar la comercialización limitada</span>.</p>
+                    </div>
+                    <div class="card p-6 rounded-xl">
+                        <h4 class="text-3xl font-bold text-emerald-300">PROMOCIÓN</h4>
+                        <p class="text-lg mt-2">Campaña de **transparencia y trazabilidad**. Uso de contenido orgánico en redes y **colaboraciones con creadores sostenibles**. Énfasis en talleres comunitarios y la estética artesanal.</p>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- SECCIÓN 6: PRESUPUESTO Y COSTOS -->
+        <section id="presupuesto" class="p-8">
+            <h2 class="section-title text-right">
+                FINANZAS
+            </h2>
+            <h3 class="subtitle text-right mt-4 text-white">
+                Costo por Unidad de Humato de Potasio
+            </h3>
+            
+            <div class="mt-8 grid md:grid-cols-2 gap-8">
+                
+                <!-- Desglose de Costos -->
+                <div class="bg-gray-800 p-8 rounded-xl shadow-2xl">
+                    <p class="text-2xl font-bold text-emerald-400 mb-4">DESGLOSE UNIDAD</p>
+                    <ul class="space-y-3 text-xl">
+                        <li>Materia Prima y Producción: <span class="font-extrabold text-white">$4.500 COP</span></li>
+                        <li>Empaque (PET/HDPE + Etiqueta): <span class="font-extrabold text-white">$2.800 COP</span></li>
+                        <li>Mano de Obra y Mermas: <span class="font-extrabold text-white">$1.700 COP</span></li>
+                    </ul>
+                    <div class="border-t-4 border-emerald-400 pt-4 mt-6">
+                        <p class="text-4xl font-black text-emerald-300">COSTO TOTAL POR UNIDAD</p>
+                        <p class="text-6xl font-black text-white mt-1">$9.000 COP</p>
+                    </div>
+                </div>
+
+                <!-- Precio Sugerido -->
+                <div class="bg-emerald-600 p-8 rounded-xl shadow-2xl text-white">
+                    <p class="text-2xl font-bold mb-4">PRECIO DE VENTA PÚBLICO</p>
+                    <p class="text-lg font-light">
+                        El precio sugerido incorpora un margen del **50%** para garantizar la reposición de materiales y la sostenibilidad financiera de Campo Vivo.
+                    </p>
+                    <p class="text-6xl font-black mt-4">$15.000 COP</p>
+                    <p class="text-2xl font-bold mt-2">Por litro</p>
+                    <p class="text-sm mt-4 italic">
+                        El valor es accesible para el consumidor urbano y permite la sostenibilidad del proyecto campesino.
+                    </p>
+                </div>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="text-center p-8 mt-16 border-t border-gray-700/50 text-gray-500">
+        <p>Propuesta de Diseño Industrial y Estrategia Comercial para Campo Vivo | Sebastián Sánchez</p>
+    </footer>
+
+</body>
+</html>
